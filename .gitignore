@@ -1,0 +1,4 @@
+searchx.exe
+node_modules/
+.DS_Store
+search-data.json

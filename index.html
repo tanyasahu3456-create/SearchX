@@ -1,0 +1,58 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SearchX | Smart Search Engine</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <div class="logo">Search<span>X</span></div>
+        <div class="tagline">Discover faster. Search smarter.</div>
+    </header>
+
+    <main>
+        <section class="hero">
+            <h1>What are you looking for?</h1>
+            <p>Smart autocomplete powered by Trie Data Structure.</p>
+
+            <div class="search-container">
+                <input
+                    type="text"
+                    id="searchInput"
+                    placeholder="Start typing something..."
+                    autocomplete="off"
+                >
+                <button id="searchButton">Search</button>
+                <div id="suggestions" class="suggestions"></div>
+            </div>
+
+            <p id="message"></p>
+        </section>
+
+        <section class="history-section">
+            <h2>Recent Searches</h2>
+            <ul id="historyList"></ul>
+        </section>
+
+<section class="history-section">
+    <div class="history-heading">
+        <h2>Recent Searches</h2>
+        <button id="clearHistory">Clear History</button>
+    </div>
+
+    <ul id="historyList"></ul>
+</section>
+
+    </main>
+
+    <footer>
+        <p>SearchX © 2026 | Built with C, Trie, HTML, CSS & JavaScript</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
